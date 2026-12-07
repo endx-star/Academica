@@ -1,0 +1,64 @@
+/* Navbar Background */
+.custom-navbar {
+  background-color: #142D40;
+}
+
+/* Logo Sizing */
+.navbar-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Nav Links */
+.custom-navbar .nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1rem;
+  padding-bottom: 4px;
+  position: relative;
+  transition: color 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #127DD7;
+}
+
+/* Active Link & Short Bottom Underline */
+.custom-navbar .nav-link.active {
+  color: #127DD7;
+}
+
+.custom-navbar .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  bottom: 0;
+  width: 60%;
+  height: 2px;
+  background-color: #127DD7;
+  border-radius: 2px;
+}
+
+/* Vertical Divider */
+.nav-divider {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.1rem;
+  user-select: none;
+}
+
+/* Register Button */
+.btn-register {
+  background-color: #008000;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.45rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-register:hover {
+  background-color: #006600;
+  color: #ffffff;
+}
